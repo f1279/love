@@ -1,0 +1,84 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ffd1dc,#ffc0cb,#ffb6c1);
+    font-family:"微软雅黑",sans-serif;
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+    color:white;
+    animation:show 1.5s;
+}
+
+h1{
+    font-size:60px;
+    margin-bottom:20px;
+    text-shadow:0 0 20px #ff4d6d;
+    animation:heart 1s infinite alternate;
+}
+
+p{
+    font-size:28px;
+    margin:15px 0;
+}
+
+button{
+    margin-top:30px;
+    padding:16px 45px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#ff4d6d;
+    font-size:24px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+#text{
+    margin-top:30px;
+    font-size:30px;
+    color:yellow;
+    font-weight:bold;
+}
+
+@keyframes heart{
+    from{
+        transform:scale(1);
+    }
+    to{
+        transform:scale(1.08);
+    }
+}
+
+@keyframes show{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}.photo{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    margin-bottom:20px;
+    box-shadow:0 0 30px rgba(255,255,255,.6);
+}
